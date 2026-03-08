@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anika's Anime World</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* Gradient + image background */
+
+body{
+background:
+linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.9)),
+url("https://wallpaperaccess.com/full/1711494.jpg");
+background-size:cover;
+background-attachment:fixed;
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(8px);
+}
+
+/* LOGO WITH IMAGE */
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:26px;
+font-weight:bold;
+color:#ff2e63;
+}
+
+.logo img{
+width:40px;
+height:40px;
+border-radius:50%;
+}
+
+/* NAV MENU */
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav li{
+cursor:pointer;
+transition:0.3s;
+}
+
+nav li:hover{
+color:#ff2e63;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:0.8;
+}
+
+/* SEARCH */
+
+.search{
+margin-top:20px;
+}
+
+.search input{
+padding:12px 20px;
+border-radius:25px;
+border:none;
+width:280px;
+}
+
+/* CONTAINER */
+
+.container{
+padding:40px;
+}
+
+.container h2{
+margin-bottom:20px;
+color:#ff2e63;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+/* CARD */
+
+.card{
+border-radius:12px;
+overflow:hidden;
+background:#111;
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.card h3{
+text-align:center;
+padding:12px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Anika's Anime World
+</div>
+
+<ul>
+<li>Home</li>
+<li>Trending</li>
+<li>Genres</li>
+<li>Movies</li>
+<li>Contact</li>
+</ul>
+
+</nav>
+
+
+<div class="hero">
+
+<h1>Welcome to Anime World</h1>
+<p>Watch Naruto, Demon Slayer, Bleach and more</p>
+
+<div class="search">
+<input type="text" placeholder="lets get blend into anime...">
+</div>
+
+</div>
+
+
+<div class="container">
+
+<h2>🔥 Popular Anime</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg" >
+<h3>Naruto</h3>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/6/6c/DemonSlayerKimetsukeyvisual.jpg">
+<h3>Demon Slayer</h3>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/Haikyu_season_1_DVD_cover.jpg/250px-Haikyu_season_1_DVD_cover.jpg">
+<h3>Haikyuu</h3>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQELFNk4emQC0UL45QYEQWNOSRsYKtz0fTZjA&s">
+<h3>Blue Lock</h3>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/7/72/Death_Note_Characters.jpg/250px-Death_Note_Characters.jpg">
+<h3>Death Note</h3>
+</div>
+
+<div class="card">
+<img src="https://preview.redd.it/is-bleach-a-genuinely-good-anime-should-i-watch-it-v0-jj7dicenspib1.jpg?width=640&crop=smart&auto=webp&s=7c6c27b8ef6de44ff6426a37fb64b52a79a3bcc5">
+<h3>Bleach</h3>
+</div>
+
+</div>
+
+</div>
+
+
+<footer>
+© 2026 Anika's Anime World
+</footer>
+
+</body>
+</html>
